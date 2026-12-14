@@ -7,7 +7,7 @@ Michirube is a rebranded build of the Unified XUL Platform (UXP), a Pale Moon li
 This repository contains the UXP source code with Michirube branding applied:
 - Product name: **Michirube**
 - Owner: **Mapel / QuantumMapleQC**
-- Website: https://tsubakiproject.qzz.io
+- Website: https://msylq.qzz.io
 - Custom icons and branding
 - Local "Get Add-ons" page with links to Pale Moon Add-ons, Basilisk Add-ons, and Classic Add-ons Archive
 - Firefox compatibility UA version: 115.0
@@ -78,7 +78,6 @@ This project is based on UXP, which is licensed under the Mozilla Public License
 
 ## Credits
 
-- **Tsubaki Project** — Michirube rebranding and distribution 
 - **Mapel** — Compiling and Building the entire source code for Linux + Windows
 - **Palemoon Developers** — For supporting and maintaining Palemoon
 - **Basilisk-Dev** — For supporting and maintaining Basilisk
@@ -88,4 +87,4 @@ This project is based on UXP, which is licensed under the Mozilla Public License
 
 ---
 
-*Michirube is released by the Tsubaki Project. Website: https://tsubakiproject.qzz.io*
+

@@ -4,10 +4,10 @@
 PROJECT="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
 BINDIR="$PROJECT/obj-michishirube/dist/bin"
 
-if [ -x "$BINDIR/michirube-bin" ]; then
-    BIN="michirube-bin"
-elif [ -x "$BINDIR/michirube" ]; then
-    BIN="michirube"
+if [ -x "$BINDIR/Michirube-bin" ]; then
+    BIN="Michirube-bin"
+elif [ -x "$BINDIR/Michirube" ]; then
+    BIN="Michirube"
 else
     echo "Michirube build not found at $BINDIR" >&2
     exit 1

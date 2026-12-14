@@ -24,7 +24,7 @@ Quick build:
 ./mach build
 ```
 
-The binary will be at `obj-michishirube/dist/bin/michirube` (and `michirube-bin`).
+The binary will be at `obj-x86_64-pc-linux-gnu/dist/bin/Michirube` (and `Michirube-bin`).
 
 ### Installable .deb package
 
@@ -32,7 +32,7 @@ After a successful build, create an installable package:
 ```bash
 # From repo root
 ./mach build
-# The .deb can be built from obj-michishirube/dist/bin/ using the packaging scripts
+# The .deb can be built from obj-x86_64-pc-linux-gnu/dist/bin/ using the packaging scripts
 ```
 
 A pre-built Beta package is available on the [Releases page](https://github.com/Michirube-Browser/UXP/releases/tag/v52.9.1-beta1).

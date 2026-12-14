@@ -7,8 +7,6 @@ Michirube is a rebranded build of the Unified XUL Platform (UXP), a Pale Moon li
 This repository contains the UXP source code with Michirube branding applied:
 - Product name: **Michirube**
 - Owner: **Mapel / QuantumMapleQC**
-- Website: https://msylq.qzz.io
-- Custom icons and branding
 - Local "Get Add-ons" page with links to Pale Moon Add-ons, Basilisk Add-ons, and Classic Add-ons Archive
 - Firefox compatibility UA version: 115.0
 
@@ -34,8 +32,6 @@ After a successful build, create an installable package:
 ./mach build
 # The .deb can be built from obj-x86_64-pc-linux-gnu/dist/bin/ using the packaging scripts
 ```
-
-A pre-built Beta package is available on the [Releases page](https://github.com/Michirube-Browser/UXP/releases/tag/v52.9.1-beta1).
 
 ## Add-ons
 
